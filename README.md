@@ -1,6 +1,6 @@
 # Dr. Oluwamayowa Joshua Ogun
 
-**Computational Biologist · Reproducible Pipeline Engineering · Multi-Omics Analytics · Translational Science**
+**Computational Biologist, PhD | Scientific AI Evaluation & Benchmarking | Structural Biology, Population Genomics & Glycobiology | Creator of OgunBiome & the DRSWAE reproducibility framework**
 
 📍 Kiel, Germany &nbsp;|&nbsp; ✉️ oluwamayowaogun@gmail.com &nbsp;|&nbsp; 🔗 [LinkedIn](https://www.linkedin.com/in/oluwamayowaogun) &nbsp;|&nbsp; 🔗 [Google Scholar](https://scholar.google.com/citations?user=ZsF5IQ8AAAAJ&hl=en&authuser=2)
 
